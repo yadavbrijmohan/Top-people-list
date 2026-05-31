@@ -3,7 +3,7 @@ export const famousPeople = [
     id: 1,
     name: "Elon Musk",
     title: "Tech Visionary & Entrepreneur",
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Elon_Musk_Royal_Society_%28crop2%29.jpg/440px-Elon_Musk_Royal_Society_%28crop2%29.jpg",
+    image: "https://en.wikipedia.org/wiki/Elon_Musk#/media/File:Elon_Musk_-_54820081119_(cropped).jpg",
     coolFacts: [
       "Founded SpaceX to make humans multiplanetary 🚀",
       "Turned Tesla into the world's most valuable car company ⚡",
