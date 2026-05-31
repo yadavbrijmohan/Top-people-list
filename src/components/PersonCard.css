@@ -1,0 +1,133 @@
+.card {
+  background: var(--card-bg, #1e1e2e);
+  border-radius: 16px;
+  margin-bottom: 16px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 32px rgba(108, 99, 255, 0.25);
+}
+
+.card-top {
+  display: flex;
+  gap: 16px;
+  padding: 16px;
+  align-items: center;
+}
+
+.img-wrapper {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.img-wrapper img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #6c63ff;
+}
+
+.category-badge {
+  position: absolute;
+  bottom: -4px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #6c63ff;
+  color: white;
+  font-size: 9px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.card-info {
+  flex: 1;
+}
+
+.card-info h2 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #fff;
+  margin: 0 0 4px;
+}
+
+.person-title {
+  font-size: 13px;
+  color: #a0a0b8;
+  margin: 0 0 10px;
+}
+
+.toggle-btn {
+  background: rgba(108, 99, 255, 0.2);
+  border: 1px solid #6c63ff;
+  color: #6c63ff;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.toggle-btn:hover {
+  background: rgba(108, 99, 255, 0.4);
+}
+
+.facts-section {
+  padding: 0 16px 16px;
+  border-top: 1px solid rgba(255,255,255,0.06);
+  animation: slideDown 0.25s ease;
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.facts-section h3 {
+  font-size: 14px;
+  color: #a0a0b8;
+  margin: 12px 0 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.facts-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.fact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 14px;
+  color: #d0d0e8;
+  line-height: 1.5;
+}
+
+.fact-number {
+  background: #6c63ff;
+  color: white;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 700;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
