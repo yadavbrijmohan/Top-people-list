@@ -617,7 +617,7 @@ export const famousPeople = [
     image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Confucius_%28%E5%AD%94%E5%AD%90%29.jpg/440px-Confucius_%28%E5%AD%94%E5%AD%90%29.jpg",
     coolFacts: [
       "His philosophy shaped 2 billion people's lives for 2,500 years 🌏",
-      "Was a giant — over 6'5" tall in ancient China 📏",
+      "Was a giant — over 6'5\" tall in ancient China 📏",
       "Worked as a shepherd, cowherd, and clerk before becoming a teacher 🐄",
       "Said 'Choose a job you love and you'll never work a day' — 2000 years ago 💼"
     ],
